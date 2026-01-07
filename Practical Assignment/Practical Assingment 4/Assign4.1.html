@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Is Even Function</title>
+</head>
+
+<body>
+  <p id="result"></p>
+
+  <script>
+    const isEven = (num) => num % 2 === 0;
+
+    let number = Number(prompt("Enter a number:"))
+    const result = isEven(number);
+
+    document.getElementById("result").textContent =
+      `${number} is even? ${result}`;
+  </script>
+</body>
+
+</html>

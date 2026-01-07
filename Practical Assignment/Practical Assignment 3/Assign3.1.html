@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Count Even & Odd Numbers</title>
+</head>
+
+<body>
+  <script>
+    let i = Number(prompt("Enter number:"));
+    let even = 0, odd = 0;
+    while (i > 0) {
+      let a = i % 10; {
+        if (a % 2 === 0) {
+          even++;
+        }
+        else {
+          odd++;
+        }
+      }
+      i = Math.floor(i / 10);
+    }
+    alert("Even: " + even + " | Odd: " + odd);
+  </script>
+
+</body>
+
+</html>

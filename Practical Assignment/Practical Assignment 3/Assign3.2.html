@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Remove Duplicates (Basic)</title>
+</head>
+
+<body>
+  <script>
+    var arr = [1, 2, 2, 3, 4, 4, 5];
+    var NewArr = [];
+
+    for (var i = 0; i < arr.length; i++) {
+
+      if (NewArr.indexOf(arr[i]) === -1) {
+
+        NewArr.push(arr[i]);
+      }
+    }
+
+    console.log(NewArr);
+    document.write("New Array: " + NewArr);
+  </script>
+</body>
+
+</html>

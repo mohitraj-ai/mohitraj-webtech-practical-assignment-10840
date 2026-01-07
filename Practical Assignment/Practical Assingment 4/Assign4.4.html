@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Paragraph Change Using Button</title>
+</head>
+
+<body>
+  <p id="bpara">HELLO!</p>
+  <button id="bclick">Click Me</button>
+
+  <script>
+    var btn = document.getElementById("bclick");
+    var para = document.getElementById("bpara");
+
+    btn.addEventListener("click", function () {
+      para.textContent = "HOLA AMIGO!";
+      para.style.color = "blue";
+    });
+  </script>
+</body>
+
+</html>
